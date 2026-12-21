@@ -1,0 +1,6 @@
+numpy
+matplotlib
+pillow
+networkx
+scipy
+jupyterlab
